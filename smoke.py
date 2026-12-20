@@ -80,7 +80,7 @@ with tempfile.TemporaryDirectory() as tmp:
     with serve(run,'127.0.0.1',0) as srv, ThreadPoolExecutor() as pool:
         pool.submit(srv.serve_forever)
         try:
-            info=dict(application=dict(language='en',platform='linux',version='7.1.0'),devices=devices,plugin=dict(uuid=uid,version='1.0.1.0'),devicePixelRatio=0,colors={})
+            info=dict(application=dict(language='en',platform='linux',version='7.1.0'),devices=devices,plugin=dict(uuid=uid,version='1.0.2.0'),devicePixelRatio=0,colors={})
             subprocess.run([str(path/'orbitpanel'),'-port',str(srv.socket.getsockname()[1]),'-pluginUUID',uid,'-registerEvent','registerPlugin','-info',json.dumps(info)],cwd=path,timeout=14,check=True)
         finally:srv.shutdown()
 if errors:raise errors[0]

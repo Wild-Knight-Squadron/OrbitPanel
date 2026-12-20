@@ -1,6 +1,6 @@
 # OrbitPanel XL Auto 1.0.2
 
-This project is unofficial and independent. It is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Free non-commercial Star Citizen use only. See notices/ for licences. For support or privacy questions use the conversation where you received this update. Keep your credentials private.
+This project is unofficial and independent. It is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games. Free non-commercial Star Citizen use only. See notices/ for licences. Use the repository issue tracker for support and contact maintainers privately about sensitive data. Keep your credentials private.
 
 This update requires the original OrbitPanel Linux x86-64 plugin and its 13 XL layouts. OpenDeck 2.14.3 restricts switchProfile to two built-in plugin IDs. This version uses ordinary key updates inside one profile. It does not change OpenDeck permissions or impersonate another plugin.
 

@@ -9,9 +9,13 @@ This project is unofficial and independent. It is neither endorsed nor supported
 
 [Choose a setup](#choose-a-setup) · [Install](#installation) · [Connect the game](#connect-star-citizen) · [Test](#verify-your-setup) · [Customize](#customize-the-xl) · [FAQ](#faq-and-troubleshooting) · [Rollback](#rollback-and-removal) · [Build](#build-from-source)
 
+## Download OrbitPanel 1.0.2
+
+[Download the Linux release](https://github.com/Wild-Knight-Squadron/OrbitPanel/releases/tag/v1.0.2) · [Follow the installation guide](install.md)
+
 ## Start from this repository
 
-This checkout includes the XL Auto 1.0.2 changes. To build locally, follow [Build from source](#build-from-source). The release archive instructions below apply when the named downloads are available.
+This checkout includes the XL Auto 1.0.2 changes. To build locally, follow [Build from source](#build-from-source). For prebuilt packages, choose the release assets listed below.
 
 ## Choose a setup
 
@@ -21,7 +25,7 @@ This checkout includes the XL Auto 1.0.2 changes. To build locally, follow [Buil
 | XL with the 13 base layouts already installed | `OrbitPanel-XL-Fix-1.0.2.tar.gz` | [Add XL Auto](#3-add-xl-auto) |
 | Individual actions on an existing OpenDeck profile | `OrbitPanel-linux-x86_64.tar.gz` | [Install the plugin only](#2-install-the-base-plugin) |
 | Preconfigured layouts on another model | `OrbitPanel-linux-x86_64.tar.gz` | [Choose your model](#models-and-compatibility) |
-| A local build or code review | `OrbitPanel-source.tar.gz` and, for XL Auto, the XL fix archive | [Build from source](#build-from-source) |
+| A local build or code review | `OrbitPanel-source.tar.gz` (includes XL Auto source) | [Build from source](#build-from-source) |
 
 Use the named release archives. GitHub’s automatically generated source downloads may omit the compiled executable. Keep the extracted installer folders for later changes.
 

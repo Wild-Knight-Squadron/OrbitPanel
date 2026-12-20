@@ -2,7 +2,9 @@
 
 This project is unofficial and independent. It is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
 
-This free, non-commercial port of [CIG's reference plugin](https://github.com/cig-oss/sc-stardeck-plugin/tree/8e7c47f9f8834e31eb4363d9aff0d7fbd1ffc78b) is for Star Citizen only. It shows your local game telemetry and sends game actions you initiate. Read the included licence and notices in io.local.orbitpanel/notices before installing. Support and privacy questions for this private build can be raised in the chat where you received it. Never include your passphrase or profile XML.
+This free, non-commercial port of [CIG's reference plugin](https://github.com/cig-oss/sc-stardeck-plugin/tree/8e7c47f9f8834e31eb4363d9aff0d7fbd1ffc78b) is for Star Citizen only. It shows your local game telemetry and sends game actions you initiate. Read the included licence and notices in io.local.orbitpanel/notices before installing. Use the repository issue tracker for general support and contact the maintainers privately about sensitive data. Never include your passphrase or profile XML.
+
+> **32-key XL** — For automatic page changes, install both release packages and select OrbitPanel-XL-Auto. See [install.md](install.md). Other models use manual profile selection in OpenDeck.
 
 ## Requirements and data use
 
@@ -30,7 +32,7 @@ Telemetry and actions use the game's [local gRPC interface](https://developers.r
 
 The 15 keypad actions cover triggers, state toggles, gauges, warnings, boost, flight instruments, ship status, navigation, pilot, mission, master mode, operator mode, quantum drive, page navigation and game status. The seven encoder actions cover flight, ship, game, pilot, mission, navigation and master mode. Turn to change tabs, push to change style and tap the strip on supported hardware. Telemetry changes alone do not issue game commands. Destructive commands retain hold confirmation. Only commands permitted by the running game can be triggered through telemetry.
 
-Use `mini`, `mk2` (also original 15-key), `xl`, `neo`, `plus` or `plus-xl`. The `mobile`, `virtual` and `galleon` templates require a compatible OpenDeck device provider reporting the matching dimensions and device type. They do not add hardware drivers. The file layouts/index.json maps each name to its page. Each page is a separate profile. Keep its filename intact for manual and automatic switching. XL social submenus use separate profiles too. Open the first page once so the plugin recognizes the deck. If Wine launch detection fails, open it manually. Disable automatic profile switching in global settings to stay on a custom layout.
+Use `mini`, `mk2` (also original 15-key), `xl`, `neo`, `plus` or `plus-xl`. The `mobile`, `virtual` and `galleon` templates require a compatible OpenDeck device provider reporting the matching dimensions and device type. They do not add hardware drivers. The file layouts/index.json maps each name to its page. Each page is a separate profile. Keep its filename intact for the XL Auto upgrade. XL social submenus use separate profiles too. Select Auto manually on the XL. It cannot take over another active profile. Disable automatic profile switching in global settings to stay on a custom layout.
 
 Keyboard shortcuts require an optional working ydotool installation with ydotoold accessible to your user. They go to the focused window. Game actions via telemetry do not need it. No Elgato desktop software, marketplace installer or Elgato AI assistant is involved. Symbols and manufacturer abbreviations replace the original artwork. Several icon choices share a symbol.
 
