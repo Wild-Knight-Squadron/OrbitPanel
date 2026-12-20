@@ -1,0 +1,16 @@
+/ref/target/
+/ref/io.local.orbitpanel.sdPlugin
+/ref/com.cloudimperiumgames.stardeck.sdPlugin/assistant/
+/ref/com.cloudimperiumgames.stardeck.sdPlugin/imgs/
+/ref/com.cloudimperiumgames.stardeck.sdPlugin/profiles/
+/ref/com.cloudimperiumgames.stardeck.sdPlugin/manifest.json
+/ref/com.cloudimperiumgames.stardeck.sdPlugin/propertyinspector/*.js
+!/ref/com.cloudimperiumgames.stardeck.sdPlugin/propertyinspector/pi.js
+/OrbitPanel/io.local.orbitpanel/
+/OrbitPanel/layouts/
+/OrbitPanel-XL-Fix/orbitpanel
+.venv/
+__pycache__/
+*.tar.gz
+*.log
+.env
