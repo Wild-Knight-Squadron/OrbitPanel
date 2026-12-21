@@ -4,7 +4,7 @@ This project is unofficial and independent. It is neither endorsed nor supported
 
 This free, non-commercial port of [CIG's reference plugin](https://github.com/cig-oss/sc-stardeck-plugin/tree/8e7c47f9f8834e31eb4363d9aff0d7fbd1ffc78b) is for Star Citizen only. It shows your local game telemetry and sends game actions you initiate. Read the included licence and notices in io.local.orbitpanel/notices before installing. Use the repository issue tracker for general support and contact the maintainers privately about sensitive data. Never include your passphrase or profile XML.
 
-> **32-key XL** — For automatic page changes, install both release packages and select OrbitPanel-XL-Auto. See [install.md](install.md). Other models use manual profile selection in OpenDeck.
+> **32-key XL** — For automatic page changes, install both release packages and select OrbitPanel-XL-Auto. See [install.md](https://github.com/Wild-Knight-Squadron/OrbitPanel/blob/main/install.md). Other models use manual profile selection in OpenDeck.
 
 ## Requirements and data use
 
